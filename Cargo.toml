@@ -7,7 +7,6 @@ description = "One async Rust API over ChatGPT (OAuth), OpenAI, Claude Code CLI,
 license = "MIT"
 readme = "README.md"
 repository = "https://github.com/Aquilesorei/ai-bridge-rs"
-homepage = "https://github.com/Aquilesorei/ai-bridge-rs"
 documentation = "https://github.com/Aquilesorei/ai-bridge-rs#readme"
 keywords = ["llm", "ai", "openai", "ollama", "gemini"]
 categories = ["api-bindings", "asynchronous"]
