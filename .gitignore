@@ -1,0 +1,13 @@
+/target/
+.idea/
+.vscode/
+.claude/
+.DS_Store
+.env
+.env.*
+*.log
+*.pem
+*.key
+credentials.json
+tokens.json
+*.chatgpt.lock
